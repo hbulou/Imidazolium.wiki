@@ -1,7 +1,7 @@
 ```xyz2blender.py``` est un script Python qui utilise l'API bpy de Blender pour construire une scène (sphères pour les atomes, cylindres pour les liaisons, plans colorés pour les cycles) à partir d'un fichier ```xyz```. La scène est sauvegardée dans un fichier ```.blend``` — à exécuter avec Blender lui-même.
 
 ```bash
-blender --background --python xyz_to_blender.py --  7QImC1/opt-7QImC1.xyz
+blender --background --python xyz_to_blender.py --  7QImC1/opt-7QImC1.xyz 7QImC1/opt-7QImC1.blend
 ```
 
 ```bash
