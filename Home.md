@@ -6,9 +6,9 @@ algorithme de "mise à plat" pour transformer une géométrie spatiale en un des
 
 # Optimisation structurale avec ORCA
  POur un tracé entre 255 nm et 345 nm
-
+```bash
 ~/src/ORCA/orca_6_1_1_linux_x86-64_shared_openmpi418_nodmrg/orca_mapspc spectre-7QImC1.out ABS -x03.594 -x14.862 -eV -n400 -w0.5
-
+```
 # Fichiers générés
 * *.out.abs.dat : le spectre élargi, continu — celui à tracer directement
 * *.out.abs.stk : les raies individuelles (un "bâton" par transition, énergie + intensité brute) — utile pour superposer les raies discrètes sur le spectre élargi dans le même graphique
