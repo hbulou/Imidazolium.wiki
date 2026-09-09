@@ -8,7 +8,9 @@ algorithme de "mise à plat" pour transformer une géométrie spatiale en un des
 # Analyse des résultats
 ## Analyser la géométrie des molécules
 * [Torsio finder](https://github.com/hbulou/Imidazolium/wiki/Torsion-finder)
-
+```bash
+python torsion_finder.py opt-2QImC1.xyz
+```
 ## Afficher les spectres
  POur un tracé entre 255 nm et 345 nm
 ```bash
