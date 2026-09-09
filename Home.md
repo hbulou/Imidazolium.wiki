@@ -7,7 +7,7 @@ algorithme de "mise à plat" pour transformer une géométrie spatiale en un des
 # Optimisation structurale avec ORCA
 # Analyse des résultats
 ## Analyser la géométrie des molécules
-* [Torsio finder]()
+* [Torsio finder](https://github.com/hbulou/Imidazolium/wiki/Torsion-finder)
 
 ## Afficher les spectres
  POur un tracé entre 255 nm et 345 nm
