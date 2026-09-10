@@ -21,3 +21,5 @@
 | *
 |slurm-17734805.out | opt-quinolein-ma-def2-TZVP-DCM.inp       | Quinolein | OPtimisation | ma-def2 | TZVP | DCM |
 |slurm-17734824.out | spectre-quinolein-ma-def2-TZVP-DCM.inp   | Quinolein | TD-DFT       | ma-def2 | TZVP | DCM |
+| *
+|slurm-17865020.out | opt-2QImC1.inp                           | Quinolein | OPtimisation | ma-def2 | TZVP | DCM |
